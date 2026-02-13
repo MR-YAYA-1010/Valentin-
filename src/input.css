@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&display=swap');
+@import "tailwindcss";
+@source "../yes.html";
+
+@layer base {
+
+  html,
+  body {
+    font-family: "Borel", cursive;
+  }
+}
+
+body {
+  height: 100vh;
+  background-color: #f8a5c2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Card */
+
+.card {
+  background: #f5ffe8;
+  width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+  /* position: relative; */
+}
+
+/* Bear image */
+
+.bear {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+/* Text */
+
+h2 {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* Buttons container */
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  height: 60px;
+}
+
+/* Yes Button */
+
+.yes {
+  background: #ff6fa5;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+/* No Button */
+
+.no {
+  /* position: absolute; */
+  /* right: 0; */
+  background: transparent;
+  border: 2px solid gray;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
